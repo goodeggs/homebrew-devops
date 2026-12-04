@@ -1,9 +1,9 @@
 class Ranch < Formula
   desc "Ranch Platform CLI"
   homepage "https://github.com/goodeggs/ranch-cli"
-  version "10.13.0"
+  version "10.14.0"
   url "http://ranch-updates.goodeggs.com/stable/ranch/#{version}/darwin-amd64.gz"
-  sha256 "da69cd4eab1d754166030f22c3dd710e9db4910866022cc312aac6c3b49f5dc9"
+  sha256 "a7910eab7f22e1161fb388afa75b8506feac9c6ad81027d11e37380f75071f39"
 
   depends_on "autossh"
   depends_on "netcat"
